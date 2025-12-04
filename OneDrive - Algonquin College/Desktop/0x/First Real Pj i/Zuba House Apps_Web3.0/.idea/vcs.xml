@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/APPs/Zuba-House-second-release-admin-panel" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/APPs/Zuba-House-second-release-mobile-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/APPs/zuba-house-vendor-panel" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Web" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Web/zuba-web2.0" vcs="Git" />
+  </component>
+</project>

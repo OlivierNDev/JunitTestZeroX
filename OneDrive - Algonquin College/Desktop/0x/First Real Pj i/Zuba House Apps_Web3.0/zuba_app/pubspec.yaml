@@ -1,0 +1,88 @@
+name: zuba_app
+description: "Zuba House E-commerce Mobile App - Shop Smart, Live Better"
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ═══════════════════════════════════════════════════════════════════════════
+  # HTTP & API
+  # ═══════════════════════════════════════════════════════════════════════════
+  dio: ^5.4.0
+  connectivity_plus: ^6.0.3
+
+  # ═══════════════════════════════════════════════════════════════════════════
+  # STATE MANAGEMENT
+  # ═══════════════════════════════════════════════════════════════════════════
+  provider: ^6.1.1
+  
+  # ═══════════════════════════════════════════════════════════════════════════
+  # LOCAL STORAGE
+  # ═══════════════════════════════════════════════════════════════════════════
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # ═══════════════════════════════════════════════════════════════════════════
+  # UI COMPONENTS
+  # ═══════════════════════════════════════════════════════════════════════════
+  cupertino_icons: ^1.0.8
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  flutter_staggered_grid_view: ^0.7.0
+  carousel_slider: ^5.0.0
+  smooth_page_indicator: ^1.1.0
+  badges: ^3.1.2
+  flutter_rating_bar: ^4.0.1
+  lottie: ^3.1.0
+  
+  # ═══════════════════════════════════════════════════════════════════════════
+  # ANIMATIONS
+  # ═══════════════════════════════════════════════════════════════════════════
+  flutter_animate: ^4.5.0
+  
+  # ═══════════════════════════════════════════════════════════════════════════
+  # UTILITIES
+  # ═══════════════════════════════════════════════════════════════════════════
+  intl: ^0.19.0
+  url_launcher: ^6.2.5
+  share_plus: ^8.0.3
+  
+  # ═══════════════════════════════════════════════════════════════════════════
+  # ICONS
+  # ═══════════════════════════════════════════════════════════════════════════
+  iconsax: ^0.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Uncomment assets when you add files:
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/animations/
+  
+  # Using system fonts for now - add custom fonts later:
+  # fonts:
+  #   - family: Outfit
+  #     fonts:
+  #       - asset: assets/fonts/Outfit-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/Outfit-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Outfit-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Outfit-Bold.ttf
+  #         weight: 700
